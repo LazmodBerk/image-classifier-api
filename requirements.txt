@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+numpy
+# Modeli hangi kütüphaneyle eğittiysen onu ekle (örneğin tensorflow veya torch)
+# tensorflow-cpu # ARM tabanlı Mac'ler için docker içinde cpu versiyonu genelde yeterlidir
